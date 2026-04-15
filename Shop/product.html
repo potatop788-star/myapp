@@ -1,6 +1,33 @@
-<?php
-include "header.html";
-?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Робот "Sonny"
+    </title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Главная страница</a>
+                </li>
+                <li>
+                    <a href="catalog.html">Каталог</a>
+                </li>
+                <li>
+                    <a href="">О нас</a>
+                </li>
+                <li>
+                    <a href="">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
         <section class="product-page">
             <div class="tovar-img-page">
                 <img src="./roboh.png" alt="">
@@ -30,6 +57,34 @@ include "header.html";
                 <button id="buyBtn">Купить</button>
             </div>
         </section>
-<?php
-include "footer.html";
-?>   
+    </main>
+        <footer>
+            <p align="center">Подвал сайта</p>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="">Главная страница</a>
+                    </li>
+                    <li>
+                        <a href="">Каталог</a>
+                    </li>
+                    <li>
+                        <a href="">О нас</a>
+                    </li>
+                    <li>
+                        <a href="">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </footer>
+        <script>
+            const btn = document.getElementById('buyBtn')
+            btn.addEventListener('click', (e)=>{
+                alert('Поздравляем с покупкой!')
+            })
+        </script>
+    
+</body>
+
+    
+</html>
